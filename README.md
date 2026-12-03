@@ -5,7 +5,7 @@
 ## 💙 About Me
 
 - 🛠️ **Core Technologies:** Go, Python, C++, Java, PostgreSQL, Redis, Docker, FastAPI
-- 🏛️ **Education:** B.S. in Computer Science, Minor in Business Administration @ University of Washington | Expected Grad: June 2028
+- 🏛️ **Education:** B.S. in Computer Science @ University of Washington | Expected Grad: June 2028
 
 ## 🌐 Connect with Me
 
